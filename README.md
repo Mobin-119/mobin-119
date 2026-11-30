@@ -23,8 +23,8 @@
 
 **Core skills**
 
-![Python](https://img.shields.io/badge/Python-009B77?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-003B3E?style=for-the-badge&logo=django&logoColor=white)
+![Python](https://img.shields.io/badge/Python-003B3E?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-009B77?style=for-the-badge&logo=django&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-003B3E?style=for-the-badge&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-009B77?style=for-the-badge&logo=playwright&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL%20&%20TSQL-003B3E?style=for-the-badge&logo=mysql&logoColor=white)
@@ -35,7 +35,7 @@
 
 **Also worked with**
 
-![PHP](https://img.shields.io/badge/PHP-009B77?style=for-the-badge&logo=php&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-003B3E?style=for-the-badge&logo=php&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-009B77?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-003B3E?style=for-the-badge&logo=kotlin&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-009B77?style=for-the-badge&logo=wordpress&logoColor=white)
@@ -45,8 +45,8 @@
 
 **Currently learning**
 
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-009B77?style=for-the-badge&logoColor=white)
-![Network Security](https://img.shields.io/badge/Network%20Security-003B3E?style=for-the-badge&logo=wireshark&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-003B3E?style=for-the-badge&logoColor=white)
+![Network Security](https://img.shields.io/badge/Network%20Security-009B77?style=for-the-badge&logo=wireshark&logoColor=white)
 
 ## 🔥 Streak
 
