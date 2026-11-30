@@ -25,6 +25,7 @@
 
 ![Python](https://img.shields.io/badge/Python-009B77?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-003B3E?style=for-the-badge&logo=django&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-003B3E?style=for-the-badge&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-009B77?style=for-the-badge&logo=playwright&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL%20&%20TSQL-003B3E?style=for-the-badge&logo=mysql&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-009B77?style=for-the-badge&logo=html5&logoColor=white)
@@ -35,7 +36,6 @@
 **Also worked with**
 
 ![PHP](https://img.shields.io/badge/PHP-009B77?style=for-the-badge&logo=php&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-003B3E?style=for-the-badge&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-009B77?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-003B3E?style=for-the-badge&logo=kotlin&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-009B77?style=for-the-badge&logo=wordpress&logoColor=white)
