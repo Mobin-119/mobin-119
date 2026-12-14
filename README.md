@@ -14,7 +14,7 @@
 ## 👨‍💻 About Me
 
 - 🐍 Passionate about **Python** and **Django**
-- 🌐 I build web applications, browser automation, and useful Python programs
+- 🌐 I build web applications, browser automation, Desktop Software and useful Python programs
 - 🤖 Currently learning **Machine Learning** and **Network Security**
 - 🎮 Gamer at heart, currently hooked on **War Thunder** (The snail got me !)
 - 📺 Favorite series: **The Sopranos**
